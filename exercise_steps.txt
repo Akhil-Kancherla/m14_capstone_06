@@ -1,0 +1,76 @@
+Lesson 6 Exercise Steps
+index.html
+
+##################
+#   Exercise 1   #
+##################
+
+Add coloring to the website
+
+1. In style.css, Add the following tag names to be styled:
+  -> body
+  -> #container
+  -> #name
+  -> #links
+  -> a
+  -> #about-me
+
+2. In style.css, Add background colors for body, #name, #links, and #about-me.
+  -> You can use this website to find the colors you want: https://www.canva.com/colors/color-palettes/
+
+3. In style.css, Update the text coloring for the elements of your choice, such as:
+  -> #name
+  -> a
+  -> #about-me
+  -> Others if you want
+
+
+##################
+#   Exercise 2   #
+##################
+
+Update the sizing of each section
+
+1. In style.css, Update the height of #container, #name, and #links.
+  -> #container should have a height between 400 - 800px.
+  -> #name can have a height between 50 - 150px.
+  -> #links can have a height between 25 - 100px.
+
+2. In style.css, Update the width of #container, #name, and #links.
+  -> #container should have a width between 700 - 1000px.
+  -> Both #name and #links should have a width of 100%.
+
+##################
+#   Exercise 3   #
+##################
+
+Position the sections of the site
+
+1. In style.css, In #container, add a margin of auto to center the website.
+
+2. In style.css, In #name and #links, Set the text-align to center.
+
+##################
+#   Exercise 4   #
+##################
+
+Add spacing around the elements
+
+1. In style.css, 
+  -> In #name, set the padding-top to 15px, and in #links set the padding-top to 25px.
+  -> Then, in the a tag, make a padding-left and padding-right of 20px.
+  -> Finally, in #about-me, update the padding to 15px.
+
+#################
+#     BONUS     #
+#################
+
+Implement a new font
+
+Google fonts: https://fonts.google.com/
+
+1. In style.css, Copy and paste the @import code from Google fonts for your selected font. 
+  -> This goes at the very top of your stylesheet.
+
+2. In style.css, Copy and paste the font-family code into the body tags.
+

@@ -1,0 +1,21 @@
+Lesson 6 Homework 2 Assignment
+index.html
+
+##############
+#   Step 1   #
+##############
+
+-> In index.html, if you haven't already, add a new image using the <img> tag.
+
+##############
+#   Step 2   #
+##############
+
+-> In style.css, make the image you'd added a specific size using width and height.
+
+
+##############
+#   Step 3   #
+##############
+
+-> In style.css, update the padding-left of the image to position it towards the center.

@@ -1,0 +1,15 @@
+Lesson 6 Homework 1 Assignment
+index.html
+
+##############
+#   Step 1   #
+##############
+
+-> In style.css, inside of the a styling, set the text-deccoration to something new.
+-> Then, update the font-size to something else as well.
+
+##############
+#   Step 2   #
+##############
+
+-> Add more styling to any element that you would like.
